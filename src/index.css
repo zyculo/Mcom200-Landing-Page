@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #E89B0C;
+  --color-on-accent: #291800;
+  --color-hero-dark: #1A110F;
+  --color-on-hero-dark: #FFF8F6;
+
+  --color-light-primary: #7D2613;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #9C3D28;
+  --color-light-on-primary-container: #FFC7BB;
+
+  --color-light-secondary: #825500;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FEAE28;
+  --color-light-on-secondary-container: #452B00;
+
+  --color-light-tertiary: #004B55;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #006572;
+  --color-light-on-tertiary-container: #D3F7FF;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FFF8F6;
+  --color-light-on-background: #231917;
+  --color-light-surface: #FFF8F6;
+  --color-light-surface-dim: #E9D6D2;
+  --color-light-surface-bright: #FFF8F6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF0ED;
+  --color-light-surface-container: #FEEAE5;
+  --color-light-surface-container-high: #F8E4E0;
+  --color-light-surface-container-highest: #F2DEDA;
+  --color-light-on-surface: #231917;
+  --color-light-surface-variant: #FADCD5;
+  --color-light-on-surface-variant: #56423E;
+  --color-light-outline: #89726C;
+  --color-light-outline-variant: #DDC0BA;
+  --color-light-inverse-surface: #392E2B;
+  --color-light-inverse-on-surface: #FFEDE9;
+  --color-light-inverse-primary: #FFB4A4;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Poppins", system-ui, sans-serif;
+  --font-body: "Poppins", system-ui, sans-serif;
+  --font-label: "Poppins", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

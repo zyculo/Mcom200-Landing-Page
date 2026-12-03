@@ -1,0 +1,6 @@
+{
+  "name": "Humraah Travel",
+  "description": "Guided mountain expeditions, 4x4 overland charters, and custom itineraries across northern Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
